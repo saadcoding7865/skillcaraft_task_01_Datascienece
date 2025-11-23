@@ -1,16 +1,15 @@
 SkillCraft Technology Internship – Task 01
 
-This repository contains my first internship task for SkillCraft Technology, where I analyzed population age-group data and created a bar chart visualization using Python.
+Task 01 focuses on visualizing the distribution of a categorical variable. I chose to analyze population age groups and created a bar chart using real-world World Bank data.
 
-Task Summary
-Loaded 3 World Bank CSV datasets
-Extracted age-wise population percentages for a user-given country
-Built a DataFrame for the 0–14, 15–64, and 65+ age groups
-Visualized the data using Matplotlib & Seaborn
-Added labels, colors, and percentage values on the bars
+What I Did
+Loaded datasets for different age groups
+Took a country name as user input
+Extracted age-wise population percentages
+Created a bar chart showing the distribution
 
-Run the Script
+Tools Used
+Python • Pandas • Matplotlib • Seaborn
+
+How to Run
 python task_01.py
-
-Skills Used
-Pandas • Matplotlib • Seaborn • Data Extraction • Visualization
